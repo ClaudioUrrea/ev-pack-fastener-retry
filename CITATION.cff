@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this release."
+title: "Robotic Disassembly of End-of-Life Electric Vehicle Battery Packs: Bayes-Optimal Fastener Retry and Escalation — code and data"
+abstract: "Bayes-optimal retry and escalation rule for robotic fastener removal in EV battery packs: closed-form thresholds, pack cycle-time moments, Sobol and value-of-information analysis, and a re-analysis of published attempt-level unfastening data."
+type: software
+version: 1.0.0
+authors:
+  - family-names: Urrea
+    given-names: Claudio
+    orcid: "https://orcid.org/0000-0001-7197-8928"
+    email: claudio.urrea@usach.cl
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Santiago of Chile"
+repository-code: "https://github.com/ClaudioUrrea/ev-pack-fastener-retry"
+identifiers:
+  - type: doi
+    value: 10.6084/m9.figshare.34028541.v3
+    description: "Release v1.0.0 archived at Figshare"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - electric vehicle battery
+  - battery recycling
+  - robotic disassembly
+  - unscrewing
+  - optimal stopping
+  - Bayesian inference
+  - imperfect inspection
+  - battery passport

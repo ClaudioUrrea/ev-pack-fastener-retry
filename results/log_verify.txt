@@ -1,0 +1,72 @@
+PASS  fixed k=1: P_esc vs (1-q)^k: diff=1.11e-16 
+PASS  fixed k=1: E[X|s] vs closed form: diff=1.42e-14 
+PASS  fixed k=3: P_esc vs (1-q)^k: diff=1.11e-16 
+PASS  fixed k=3: E[X|s] vs closed form: diff=2.13e-14 
+PASS  fixed k=6: P_esc vs (1-q)^k: diff=2.78e-16 
+PASS  fixed k=6: E[X|s] vs closed form: diff=7.11e-14 
+PASS  theta->0: Pdmg equals 1-prod G_N^n: diff=2.71e-09 theta = 1e-9, so a difference of order 81e-9 is expected
+PASS  d=0: J(Bayes) = J(Bayes without damage term): diff=0 
+PASS  d=0: Pdmg = 0: diff=4.44e-16 
+PASS  e=0: eta=1 vs no signature (J): diff=0 
+PASS  eta=1, H4: belief after 3 engagement failures = prior: diff=8.33e-17 
+PASS  sigma=psi=1: P(flag|N)=0 and P(flag|D,S)=1: diff=0 
+PASS  kappa=rho=0: switching DP = single-strategy DP (J): diff=0 
+             H1        H2           H3        H4          all      gap_max_in      gap_max_out        
+            min  max  min  max     min  max  min  max     min  max        min  max         min     max
+strategy                                                                                              
+informed    1.0  1.0  1.0  1.0  0.5345  1.0  1.0  1.0  0.5345  1.0        0.0  0.0         0.0  0.0025
+uninformed  1.0  1.0  1.0  1.0  0.9855  1.0  1.0  1.0  0.9855  1.0        0.0  0.0         0.0  0.0010
+PASS  Theorem 1 numerical: max relative gap OSLA-DP inside H1-H4: diff=2.18e-15 cap K=30
+largest gap outside H1-H4: {'set': 'uniform 2000', 'cls': 'module_bolt', 'strategy': 'informed', 't_oh': 30.0, 'eta': '0.8', 'n': 2000, 'H1': 1.0, 'H2': 1.0, 'H3': 0.5345, 'H4': 1.0, 'all': 0.5345, 'gap_max_in': 1.3530974985523376e-15, 'gap_max_out': 0.0024547070444391693, 'share_gap_out_pos': 0.010741138560687433}
+PASS  DES seed 2001 fixed(1,) eta=None: J in 99% CI: diff=4.3 CI half-width 8.59
+PASS  DES seed 2001 fixed eta=None: Pdmg in 99% CI: diff=0.000343 
+PASS  DES seed 2002 fixed(1,) eta=None: J in 99% CI: diff=0.266 CI half-width 8.20
+PASS  DES seed 2002 fixed eta=None: Pdmg in 99% CI: diff=1.68e-06 
+PASS  DES seed 2003 fixed(1,) eta=None: J in 99% CI: diff=4.55 CI half-width 5.07
+PASS  DES seed 2003 fixed eta=None: Pdmg in 99% CI: diff=0.00208 
+PASS  DES seed 2001 fixed(3,) eta=None: J in 99% CI: diff=1.58 CI half-width 14.65
+PASS  DES seed 2001 fixed eta=None: Pdmg in 99% CI: diff=0.000292 
+PASS  DES seed 2002 fixed(3,) eta=None: J in 99% CI: diff=7.87 CI half-width 13.51
+PASS  DES seed 2002 fixed eta=None: Pdmg in 99% CI: diff=0.000172 
+PASS  DES seed 2003 fixed(3,) eta=None: J in 99% CI: diff=0.111 CI half-width 7.32
+PASS  DES seed 2003 fixed eta=None: Pdmg in 99% CI: diff=0.000332 
+PASS  DES seed 2001 first_stall(3,) eta=0.95: J in 99% CI: diff=1.08 CI half-width 10.53
+PASS  DES seed 2001 first_stall eta=0.95: Pdmg in 99% CI: diff=0.00213 
+PASS  DES seed 2002 first_stall(3,) eta=0.95: J in 99% CI: diff=3.43 CI half-width 8.79
+PASS  DES seed 2002 first_stall eta=0.95: Pdmg in 99% CI: diff=0.00153 
+PASS  DES seed 2003 first_stall(3,) eta=0.95: J in 99% CI: diff=1.71 CI half-width 5.11
+PASS  DES seed 2003 first_stall eta=0.95: Pdmg in 99% CI: diff=0.000746 
+PASS  DES seed 2001 osla() eta=0.95: J in 99% CI: diff=3.01 CI half-width 7.07
+PASS  DES seed 2001 osla eta=0.95: Pdmg in 99% CI: diff=0.000811 
+PASS  DES seed 2002 osla() eta=0.95: J in 99% CI: diff=0.48 CI half-width 7.03
+PASS  DES seed 2002 osla eta=0.95: Pdmg in 99% CI: diff=0.00249 
+PASS  DES seed 2003 osla() eta=0.95: J in 99% CI: diff=2.72 CI half-width 4.45
+PASS  DES seed 2003 osla eta=0.95: Pdmg in 99% CI: diff=0.00127 
+PASS  DES seed 2001 osla() eta=None: J in 99% CI: diff=5.17 CI half-width 7.94
+PASS  DES seed 2001 osla eta=None: Pdmg in 99% CI: diff=0.000991 
+PASS  DES seed 2002 osla() eta=None: J in 99% CI: diff=6.04 CI half-width 7.75
+PASS  DES seed 2002 osla eta=None: Pdmg in 99% CI: diff=0.00243 
+PASS  DES seed 2003 osla() eta=None: J in 99% CI: diff=3.14 CI half-width 4.67
+PASS  DES seed 2003 osla eta=None: Pdmg in 99% CI: diff=0.00229 
+PASS  DES seed 2001 dp_switch(10,) eta=0.8: J in 99% CI: diff=2.67 CI half-width 7.86
+PASS  DES seed 2001 dp_switch eta=0.8: Pdmg in 99% CI: diff=0.000595 
+PASS  DES seed 2002 dp_switch(10,) eta=0.8: J in 99% CI: diff=1.74 CI half-width 7.56
+PASS  DES seed 2002 dp_switch eta=0.8: Pdmg in 99% CI: diff=0.000233 
+PASS  DES seed 2003 dp_switch(10,) eta=0.8: J in 99% CI: diff=2.14 CI half-width 4.17
+PASS  DES seed 2003 dp_switch eta=0.8: Pdmg in 99% CI: diff=0.000836 
+PASS  DES under deviation [wear 10 %]: J in 99% CI: diff=4.24 CI half-width 12.66
+PASS  DES under deviation [wear 10 %]: Pdmg in 99% CI: diff=0.00104 
+PASS  DES under deviation [state-dependent e (H4 violated)]: J in 99% CI: diff=0.484 CI half-width 11.68
+PASS  DES under deviation [state-dependent e (H4 violated)]: Pdmg in 99% CI: diff=0.00167 
+PASS  DES under deviation [signature misclassified (eta 0.7, assumed 0.95)]: J in 99% CI: diff=3.08 CI half-width 10.66
+PASS  DES under deviation [signature misclassified (eta 0.7, assumed 0.95)]: Pdmg in 99% CI: diff=0.00057 
+PASS  DES under deviation [parameters overestimated 30 %]: J in 99% CI: diff=2.89 CI half-width 10.07
+PASS  DES under deviation [parameters overestimated 30 %]: Pdmg in 99% CI: diff=0.00044 
+PASS  DES fixed_io (k 3 cleared U, k 6 flagged I): J in 99% CI: diff=0.829 CI half-width 12.15
+PASS quantile P50 ('fixed', 3) eta=None: FFT vs DES 99% CI +/- bound 2207.2 DES CI [2204.9, 2213.6]
+PASS quantile P95 ('fixed', 3) eta=None: FFT vs DES 99% CI +/- bound 3149.2 DES CI [3141.5, 3164.2]
+PASS quantile P99 ('fixed', 3) eta=None: FFT vs DES 99% CI +/- bound 3659.0 DES CI [3633.6, 3676.4]
+PASS quantile P50 ('osla',) eta=0.95: FFT vs DES 99% CI +/- bound 2309.9 DES CI [2309.2, 2314.3]
+PASS quantile P95 ('osla',) eta=0.95: FFT vs DES 99% CI +/- bound 2890.4 DES CI [2886.3, 2900.2]
+PASS quantile P99 ('osla',) eta=0.95: FFT vs DES 99% CI +/- bound 3205.7 DES CI [3196.8, 3224.8]
+65/65 passed in 44s

@@ -1,0 +1,13 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+gap outside: E4 ranges | prior none | strategy U,0.0010480014537634138,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=0.95; positive gap in 1 of 114 cases outside"
+gap outside: E4 ranges | prior none | strategy I,0.0024547070444391693,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=0.8; positive gap in 34 of 6816 cases outside"
+gap outside: E4 ranges | prior cleared | strategy U,8.024974403724818e-16,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.8; positive gap in 0 of 114 cases outside"
+gap outside: E4 ranges | prior cleared | strategy I,0.00021215375084634273,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.95; positive gap in 19 of 6816 cases outside"
+gap outside: E4 ranges | prior flagged | strategy U,0.0013102600703637326,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=None; positive gap in 3 of 114 cases outside"
+gap outside: E4 ranges | prior flagged | strategy I,0.017234222089353556,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=0.95; positive gap in 32 of 6816 cases outside"
+gap outside: H2 relaxed | prior none | strategy U,4.246549315339864e-15,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.95; positive gap in 0 of 129 cases outside"
+gap outside: H2 relaxed | prior none | strategy I,0.002064859042207045,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=None; positive gap in 16 of 2856 cases outside"
+gap outside: H2 relaxed | prior cleared | strategy U,1.3756056393126703e-05,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.8; positive gap in 1 of 129 cases outside"
+gap outside: H2 relaxed | prior cleared | strategy I,1.8367147639915947e-05,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.8; positive gap in 11 of 2856 cases outside"
+gap outside: H2 relaxed | prior flagged | strategy U,0.028139039091258124,nan,nan,nan,True,"max at module_bolt, t_oh=30, eta=0.95; positive gap in 2 of 129 cases outside"
+gap outside: H2 relaxed | prior flagged | strategy I,0.019967987751739778,nan,nan,nan,True,"max at busbar_fastener, t_oh=30, eta=0.8; positive gap in 15 of 2856 cases outside"

@@ -1,0 +1,4 @@
+eta,t_oh_low,t_oh_high,n_crossings,max_median_gain_pct,t_oh_at_max,method
+0.8,37.50495343963909,172.85489973501862,2,2.9293534742502088,60,linear interpolation of the median gain (Bayes with inspection vs k_oracle) on the t_oh grid
+0.95,35.77427544667126,183.60373044211616,2,3.460555018743269,60,linear interpolation of the median gain (Bayes with inspection vs k_oracle) on the t_oh grid
+None,38.10697655202278,151.14165812329844,2,2.0478140441895403,60,linear interpolation of the median gain (Bayes with inspection vs k_oracle) on the t_oh grid

@@ -1,0 +1,6 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+"Thm 1: max |gap| OSLA vs DP inside H1,H3,H4 (all priors, both sets)",3.597107539412827e-15,0.0,3.597107539412827e-15,1e-12,True,"391455 (sample, class, t_oh, eta, strategy, prior) cases; 25722 of them violate H2"
+"Thm 1: H2 not required (cases inside H1,H3,H4 with H2 false > 0)",1.0,1.0,0.0,0,True,
+"Thm 1: DP action = OSLA action at every node (inside, |G|>1e-9)",0.0,0.0,0.0,0,True,
+"Thm 1: stopping set is an up-set (closedness) inside H1,H3,H4",0.0,0.0,0.0,0,True,
+info: max gap outside (all priors),0.028139039091258124,0.0024547070444391693,nan,nan,True,not a pass/fail check

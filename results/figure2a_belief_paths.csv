@@ -1,0 +1,46 @@
+stream,n,belief_not_nominal,escalate
+torque stalls (eta = 0.95),0,0.15,False
+torque stalls (eta = 0.95),1,0.7094194693197688,False
+torque stalls (eta = 0.95),2,0.976643241821586,True
+torque stalls (eta = 0.95),3,0.9988225062943022,False
+torque stalls (eta = 0.95),4,0.9999472649381183,False
+torque stalls (eta = 0.95),5,0.9999977452841436,False
+torque stalls (eta = 0.95),6,0.9999999054251024,False
+torque stalls (eta = 0.95),7,0.9999999960633646,False
+torque stalls (eta = 0.95),8,0.9999999998366353,False
+torque stalls (eta = 0.95),9,0.9999999999932286,False
+torque stalls (eta = 0.95),10,0.9999999999997194,False
+torque stalls (eta = 0.95),11,0.9999999999999883,False
+torque stalls (eta = 0.95),12,0.9999999999999994,False
+torque stalls (eta = 0.95),13,1.0,False
+torque stalls (eta = 0.95),14,1.0,False
+failures (no signature),0,0.15,False
+failures (no signature),1,0.4583067674044714,False
+failures (no signature),2,0.8263565000613611,False
+failures (no signature),3,0.9685303693318588,True
+failures (no signature),4,0.9954448684076656,False
+failures (no signature),5,0.999388443954195,False
+failures (no signature),6,0.9999202483302355,False
+failures (no signature),7,0.9999897286538753,False
+failures (no signature),8,0.9999986844270601,False
+failures (no signature),9,0.9999998319137045,False
+failures (no signature),10,0.999999978547765,False
+failures (no signature),11,0.9999999972634697,False
+failures (no signature),12,0.9999999996509936,False
+failures (no signature),13,0.9999999999554934,False
+failures (no signature),14,0.9999999999943247,False
+engagement failures (eta = 0.95),0,0.15,False
+engagement failures (eta = 0.95),1,0.1823554714964211,False
+engagement failures (eta = 0.95),2,0.2219461773189162,False
+engagement failures (eta = 0.95),3,0.269810840668776,False
+engagement failures (eta = 0.95),4,0.3265706802468269,False
+engagement failures (eta = 0.95),5,0.39203695854457576,False
+engagement failures (eta = 0.95),6,0.46482796359906625,False
+engagement failures (eta = 0.95),7,0.5421964500152218,False
+engagement failures (eta = 0.95),8,0.6202777358664405,False
+engagement failures (eta = 0.95),9,0.6948032652144986,False
+engagement failures (eta = 0.95),10,0.7620399182951844,False
+engagement failures (eta = 0.95),11,0.8195411693970206,False
+engagement failures (eta = 0.95),12,0.8664099869046695,True
+engagement failures (eta = 0.95),13,0.9030745960885519,False
+engagement failures (eta = 0.95),14,0.9308054912232917,False

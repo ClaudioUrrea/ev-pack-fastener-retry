@@ -1,0 +1,44 @@
+/tmp/cr/run/ev-pack-fastener-retry-1.0.0/code/qu_reanalysis.py:32: RuntimeWarning: overflow encountered in exp
+  sig = lambda x: 1 / (1 + np.exp(-x))
+/tmp/cr/run/ev-pack-fastener-retry-1.0.0/code/qu_reanalysis.py:32: RuntimeWarning: overflow encountered in exp
+  sig = lambda x: 1 / (1 + np.exp(-x))
+                                                   0          1          2
+method                                            M1         M2         M3
+counts                                     59/18/3/0  15/7/1/57  69/10/1/0
+cond_success_1                                0.7375     0.1875     0.8625
+cond_success_2                                0.8571     0.1077     0.9091
+cond_success_3                                   1.0     0.0172        1.0
+p_constant                                    0.7692     0.1133     0.8696
+G2_pooled                                     3.0327    11.7323     0.4812
+df_pooled                                          2          2          2
+p_asym_pooled                                 0.2195     0.0028     0.7862
+p_boot_pooled                                 0.2544     0.0045     0.8315
+G2_joint                                      8.1947    17.6098     3.4327
+df_joint                                           8          8          8
+p_asym_joint                                  0.4147     0.0243     0.9043
+p_boot_joint                                  0.2277     0.0484     0.5403
+mix_w                                         0.5024     0.2992     0.5024
+mix_pg                                        0.7692      0.661     0.8696
+mix_pb                                        0.7692        0.0     0.8696
+LL_mix                                      -56.1812   -66.3357   -35.6235
+LL_sat                                      -54.6649   -65.8661   -35.3829
+LL_const                                    -56.1812   -71.7322   -35.6235
+AIC_const                                   114.3625   145.4644    73.2471
+AIC_mix                                     118.3625   138.6714    77.2471
+cond_success_nonincreasing_in_every_joint      False       True      False
+   method held_out train_counts test_counts  p_const  mix_w  mix_pg  mix_pb  logscore_const  logscore_latent  diff_latent_minus_const trend_predicted  trend_observed  primary
+0      M2       T1    12/5/1/42    3/2/0/15    0.119  0.312   0.663   0.000         -16.600          -15.405                    1.195      decreasing      decreasing     True
+1      M2       T2    11/4/0/45    4/3/1/12    0.097  0.253   0.766   0.000         -22.833          -23.833                   -1.000      decreasing      decreasing     True
+2      M2       T3    11/5/1/43    4/2/0/14    0.111  0.297   0.643   0.000         -18.366          -16.661                    1.705      decreasing      decreasing     True
+3      M2      Nut    11/7/1/41    4/0/0/16    0.126  0.340   0.589   0.000         -14.746          -12.520                    2.226      decreasing      decreasing     True
+4      M1       T1    49/10/1/0    10/8/2/0    0.833  0.002   0.833   0.833         -25.148          -25.148                    0.000  non-decreasing  non-decreasing    False
+5      M1       T2    44/13/3/0    15/5/0/0    0.759  0.001   0.759   0.759         -12.627          -12.627                    0.000  non-decreasing  non-decreasing    False
+6      M1       T3    45/13/2/0    14/5/1/0    0.779  0.502   0.779   0.779         -15.563          -15.563                   -0.000  non-decreasing  non-decreasing    False
+7      M1      Nut    39/18/3/0    20/0/0/0    0.714  0.502   0.714   0.714          -6.729           -6.729                   -0.000  non-decreasing  non-decreasing    False
+8      M3       T1     54/5/1/0    15/5/0/0    0.896  0.700   0.857   1.000         -13.501          -13.864                   -0.363      decreasing  non-decreasing    False
+9      M3       T2     53/7/0/0    16/3/1/0    0.896  0.498   0.896   0.896         -13.501          -13.501                   -0.000  non-decreasing  non-decreasing    False
+10     M3       T3     51/8/1/0    18/2/0/0    0.857  0.502   0.857   0.857          -6.975           -6.975                    0.000  non-decreasing  non-decreasing    False
+11     M3      Nut    49/10/1/0    20/0/0/0    0.833  0.002   0.833   0.833          -3.646           -3.646                   -0.000  non-decreasing  non-decreasing    False
+                                               quantity             observed predicted_range nominal  inside                                                      note
+0  first-attempt yield (Method 2, per run of 9 targets)  0.78-0.89 (7/9-8/9)     0.665-0.970   0.892    True   binomial 95% predictive interval at nominal q: 6-9 of 9
+1                  cumulative yield within two attempts         1.00 (27/27)     0.888-0.999   0.988    True  P(27/27 | nominal) = 0.730; P(27/27 | lower end) = 0.040

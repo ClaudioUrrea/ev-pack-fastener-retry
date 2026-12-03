@@ -1,0 +1,13 @@
+method,joint,success_attempt1,success_attempt2,success_attempt3,failed_all_three,n,source
+M1,T1,10,8,2,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M1,T2,15,5,0,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M1,T3,14,5,1,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M1,Nut,20,0,0,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M2,T1,3,2,0,15,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M2,T2,4,3,1,12,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M2,T3,4,2,0,14,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M2,Nut,4,0,0,16,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M3,T1,15,5,0,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M3,T2,16,3,1,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M3,T3,18,2,0,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"
+M3,Nut,20,0,0,0,20,"Qu et al. 2024, Automation 5(2):50-67, Fig. 12; digitized from the publisher image (3255x2554 px)"

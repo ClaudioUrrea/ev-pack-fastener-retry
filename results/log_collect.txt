@@ -1,0 +1,25 @@
+E4_results.csv: (98326, 151)
+
+KEY FIGURES (median relative difference in J, eval seeds 1001-1100; negative = better than reference)
+ t_oh= 30.0 eta=None | bayes vs k3 -9.83% [-14.02, -8.09] | vs k_oracle +2.37% [+0.82, +3.38] | vs k_oracle_io +0.00% [+0.00, +0.00] | switch vs k_oracle_io -0.00% [-0.08, +0.00]
+ t_oh= 30.0 eta=0.95 | bayes vs k3 -10.43% [-14.45, -8.64] | vs k_oracle +1.78% [+0.27, +2.93] | vs k_oracle_io -0.35% [-0.51, -0.29] | switch vs k_oracle_io -0.70% [-0.90, -0.46]
+ t_oh= 90.0 eta=None | bayes vs k3 -13.36% [-18.00, -9.45] | vs k_oracle -1.99% [-3.52, +0.51] | vs k_oracle_io +0.00% [+0.00, +0.00] | switch vs k_oracle_io -1.50% [-1.98, -1.15]
+ t_oh= 90.0 eta=0.95 | bayes vs k3 -13.71% [-19.31, -10.65] | vs k_oracle -3.02% [-4.69, -1.51] | vs k_oracle_io -0.46% [-0.92, -0.34] | switch vs k_oracle_io -2.59% [-3.10, -2.18]
+ t_oh=300.0 eta=None | bayes vs k3 -34.42% [-41.15, -29.91] | vs k_oracle +2.10% [+1.48, +2.54] | vs k_oracle_io +0.00% [+0.00, +0.00] | switch vs k_oracle_io -2.69% [-4.53, -1.94]
+ t_oh=300.0 eta=0.95 | bayes vs k3 -34.82% [-41.15, -31.27] | vs k_oracle +1.63% [+0.54, +2.40] | vs k_oracle_io -0.05% [-0.22, -0.00] | switch vs k_oracle_io -3.50% [-5.11, -2.85]
+
+VALUE LADDER (table "ladder"; eval seeds, eta 0.95): median % per rung [sets in which the rung increases J]
+  1 k=3 -> best k tuned on the population            30 s   -6.766% [30] |    90 s   +0.221% [51] |   300 s   +0.000% [0]
+  2 best k per parameter set (standard strategy)     30 s   -6.625% [0] |    90 s   -3.502% [0] |   300 s   -6.135% [0]
+  3 choose the strategy too                          30 s   +0.000% [0] |    90 s   -1.639% [0] |   300 s  -31.768% [0]
+  4 inspection: (strategy, k) per outcome            30 s   +2.375% [65] |    90 s   -1.989% [43] |   300 s   +2.102% [71]
+  5 Bayes rule with failure signature                30 s   -0.354% [0] |    90 s   -0.461% [0] |   300 s   -0.045% [0]
+  6 strategy switching after a stall                 30 s   -0.001% [0] |    90 s   -1.313% [0] |   300 s   -3.094% [0]
+  T total: Bayes with switching vs k=3               30 s  -11.823% [24] |    90 s  -15.746% [13] |   300 s  -38.399% [3]
+  B Bayes without switching vs k=3                   30 s  -10.432% [26] |    90 s  -13.708% [18] |   300 s  -34.821% [4]
+STRUCTURAL CHECK rungs 2, 3, 5, 6 never increase J in any set, scenario or seed set: PASS (4000 set-rung pairs)
+
+INSPECTION WINDOW (table "inspection_window"):
+  eta= 0.8: 37.5 - 172.9 s (max median gain +2.93% at 60 s)
+  eta=0.95: 35.8 - 183.6 s (max median gain +3.46% at 60 s)
+  eta=None: 38.1 - 151.1 s (max median gain +2.05% at 60 s)

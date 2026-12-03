@@ -1,0 +1,26 @@
+group,name,low,high,nominal,source
+epistemic (Sobol input),mu_theta,0.02,0.5,0.15,declared; no published prevalence per pack (Gbadebo 2026: some fasteners oxidized or damaged)
+epistemic (Sobol input),nu,2.0,50.0,10.0,declared Beta concentration (pack-to-pack heterogeneity)
+epistemic (Sobol input),fS,0.1,0.6,0.3,declared share of seized among non-nominal joints
+epistemic (Sobol input),pN,0.95,0.99,0.97,Tan 2025 (97/100); Chang 2025 (97.8 %); Allen 2026 (97 %)
+epistemic (Sobol input),uD,0.4,0.95,0.7,declared; Gbadebo 2026 ~90 % on a pack with oxidized/damaged fasteners (indication)
+epistemic (Sobol input),uS,0.05,0.6,0.25,declared; Mangold 2023 (break-loose torque with corrosion); Xiao 2026 (co-rotation)
+epistemic (Sobol input),e,0.02,0.3,0.08,Qu 2024 Fig. 12 Methods 1 and 3; Tan 2025 (3/100 by position)
+epistemic (Sobol input),dN,0.001,0.02,0.005,declared; no published damage rate (Grollitsch 2025; Villagrossi 2023 qualitative)
+epistemic (Sobol input),mD,1.0,5.0,2.0,declared
+epistemic (Sobol input),mS,1.0,5.0,3.0,declared
+epistemic (Sobol input),ca,6.0,34.0,20.0,Qu 2024 Fig. 14 (20-34 s); Hathaway 2025 Table 1 (6-18.5 s); Gbadebo 2026 (7.1 s)
+epistemic (Sobol input),tman_q,0.0,1.0,0.5,quantile of the class range of manual removal time (comonotone across classes)
+epistemic (Sobol input),mh,2.0,5.0,3.0,declared multiplier of manual time for a seized joint (no published value)
+fixed,CA_CV,0.2,0.2,0.2,declared coefficient of variation of one attempt duration (Gamma)
+joint class,cover_screw,3.0,12.0,39.0,count n (nominal column); t_man range low-high (s): Qu 2024; Hathaway 2025; Rosenberg 2022
+joint class,module_bolt,6.9,23.5,28.0,count n (nominal column); t_man range low-high (s): Qu 2024; Hathaway 2025; Rosenberg 2022
+joint class,busbar_fastener,4.0,14.2,14.0,count n (nominal column); t_man range low-high (s): Qu 2024; Hathaway 2025; Rosenberg 2022
+design (not sampled),sigma,0.6,0.95,0.8,"grid [0.6, 0.8, 0.95]"
+design (not sampled),psi,0.7,0.98,0.9,"grid [0.7, 0.9, 0.98]"
+design (not sampled),t_insp,0.0,5.0,2.0,"grid [0.0, 1.0, 2.0, 5.0]"
+design (not sampled),kappa,0.25,1.0,0.5,"grid [0.25, 0.5, 1.0]"
+design (not sampled),rho,0.3,0.7,0.5,"grid [0.3, 0.5, 0.7]"
+design (not sampled),lam,0.0,50.0,10.0,"grid [0.0, 1.0, 5.0, 10.0, 20.0, 50.0]"
+scenario (not sampled),t_oh,30.0,300.0,90.0,"no published measurement (Nabli 2025; Itadera & Domae 2025): {30, 90, 300} s"
+scenario (not sampled),eta,0.8,0.95,0.95,"{none, 0.8, 0.95}; 1.0 as limit case"

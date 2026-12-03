@@ -1,0 +1,81 @@
+set,t_oh,eta,rung,reference,policy,label,n,median_rel_diff_J_pct,min_pct,max_pct,n_sets_up,n_sets_equal,n_sets_down,cannot_increase
+confirm,90.0,0.95,1,k3,k_tuned,k=3 -> best k tuned on the population,100,-0.3139433516659732,-19.808632870451664,29.135948908924696,48,0,52,False
+confirm,90.0,0.95,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-3.7154049287352446,-36.679242962143164,0.0,0,21,79,True
+confirm,90.0,0.95,3,k_oracle_U,k_oracle,choose the strategy too,100,-1.3143582216958403,-55.297878414883606,0.0,0,44,56,True
+confirm,90.0,0.95,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,-0.38111704519124917,-11.311095791629906,20.82175465371934,49,0,51,False
+confirm,90.0,0.95,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.551096885790866,-5.408710554669454,0.0,0,15,85,True
+confirm,90.0,0.95,6,bayes,bayes_switch,strategy switching after a stall,100,-1.5247962696727901,-7.6931641603145735,0.0,0,6,94,True
+confirm,90.0,0.95,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-15.071602656279433,-59.41778601546554,15.59288997562728,10,0,90,False
+confirm,90.0,0.95,B,k3,bayes,Bayes without switching vs k=3,100,-13.174953071527227,-59.41778601546554,17.2517752025101,17,0,83,False
+eval,30.0,0.8,1,k3,k_tuned,k=3 -> best k tuned on the population,100,-6.766218799222533,-45.38438981057992,25.207817257122567,30,0,70,False
+eval,30.0,0.8,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.6246539093323475,-46.80764182189737,0.0,0,16,84,True
+eval,30.0,0.8,3,k_oracle_U,k_oracle,choose the strategy too,100,0.0,-44.29534273086789,0.0,0,84,16,True
+eval,30.0,0.8,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.3745031470233515,-8.303914706281603,14.731332523483607,65,0,35,False
+eval,30.0,0.8,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.15053204403225384,-1.4364251295288506,0.0,0,18,82,True
+eval,30.0,0.8,6,bayes,bayes_switch,strategy switching after a stall,100,-0.004660158815070916,-11.064777999042938,0.0,0,47,53,True
+eval,30.0,0.8,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-11.488959358006209,-69.64401406227606,13.287974252267665,25,0,75,False
+eval,30.0,0.8,B,k3,bayes,Bayes without switching vs k=3,100,-9.925409588441806,-69.64401406227606,13.34832191640763,26,0,74,False
+eval,30.0,0.95,1,k3,k_tuned,k=3 -> best k tuned on the population,100,-6.766218799222533,-45.38438981057992,25.207817257122567,30,0,70,False
+eval,30.0,0.95,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.6246539093323475,-46.80764182189737,0.0,0,16,84,True
+eval,30.0,0.95,3,k_oracle_U,k_oracle,choose the strategy too,100,0.0,-44.29534273086789,0.0,0,84,16,True
+eval,30.0,0.95,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.3745031470233515,-8.303914706281603,14.731332523483607,65,0,35,False
+eval,30.0,0.95,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.35428092645995557,-2.4124676428310368,3.604252084885807e-14,0,14,86,True
+eval,30.0,0.95,6,bayes,bayes_switch,strategy switching after a stall,100,-0.0009062863637860349,-11.282664570489318,0.0,0,46,54,True
+eval,30.0,0.95,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-11.823337952687325,-69.64401406227606,13.26460644435975,24,0,76,False
+eval,30.0,0.95,B,k3,bayes,Bayes without switching vs k=3,100,-10.431615952817914,-69.64401406227606,13.348321916407672,26,0,74,False
+eval,30.0,None,1,k3,k_tuned,k=3 -> best k tuned on the population,100,-6.766218799222533,-45.38438981057992,25.207817257122567,30,0,70,False
+eval,30.0,None,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.6246539093323475,-46.80764182189737,0.0,0,16,84,True
+eval,30.0,None,3,k_oracle_U,k_oracle,choose the strategy too,100,0.0,-44.29534273086789,0.0,0,84,16,True
+eval,30.0,None,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.3745031470233515,-8.303914706281603,14.731332523483607,65,0,35,False
+eval,30.0,None,5,k_oracle_io,bayes,Bayes rule with failure signature,100,0.0,0.0,0.0,0,100,0,True
+eval,30.0,None,6,bayes,bayes_switch,strategy switching after a stall,100,-0.0042541638091484315,-11.06477799904289,0.0,0,50,50,True
+eval,30.0,None,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-11.191744480541903,-69.64401406227606,13.309172558154762,25,0,75,False
+eval,30.0,None,B,k3,bayes,Bayes without switching vs k=3,100,-9.82962854440525,-69.64401406227606,13.34832191640763,26,0,74,False
+eval,90.0,0.8,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.22087524466170147,-23.62151594105851,16.050155565492986,51,0,49,False
+eval,90.0,0.8,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-3.501551059247479,-54.639193263768185,0.0,0,23,77,True
+eval,90.0,0.8,3,k_oracle_U,k_oracle,choose the strategy too,100,-1.6390954121886658,-58.83107936013536,0.0,0,42,58,True
+eval,90.0,0.8,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,-1.989460949580665,-11.403128313130283,14.60206050859889,43,0,57,False
+eval,90.0,0.8,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.19379024581501603,-1.9662811714076647,3.892326333656285e-14,0,11,89,True
+eval,90.0,0.8,6,bayes,bayes_switch,strategy switching after a stall,100,-1.394360675210389,-9.598050557005894,0.0,0,3,97,True
+eval,90.0,0.8,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-15.259334455550434,-68.61869557736924,9.777770566592263,17,0,83,False
+eval,90.0,0.8,B,k3,bayes,Bayes without switching vs k=3,100,-13.480649827641882,-68.61869557736924,9.941738201561384,19,0,81,False
+eval,90.0,0.95,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.22087524466170147,-23.62151594105851,16.050155565492986,51,0,49,False
+eval,90.0,0.95,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-3.501551059247479,-54.639193263768185,0.0,0,23,77,True
+eval,90.0,0.95,3,k_oracle_U,k_oracle,choose the strategy too,100,-1.6390954121886658,-58.83107936013536,0.0,0,42,58,True
+eval,90.0,0.95,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,-1.989460949580665,-11.403128313130283,14.60206050859889,43,0,57,False
+eval,90.0,0.95,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.46084182428601955,-4.894278273329662,3.5766536014780787e-14,0,10,90,True
+eval,90.0,0.95,6,bayes,bayes_switch,strategy switching after a stall,100,-1.3134857684765553,-9.741448501141976,0.0,0,4,96,True
+eval,90.0,0.95,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-15.746286233800408,-68.8222559200837,9.739141820210227,13,0,87,False
+eval,90.0,0.95,B,k3,bayes,Bayes without switching vs k=3,100,-13.708426791047524,-68.8222559200837,9.941738201561423,18,0,82,False
+eval,90.0,None,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.22087524466170147,-23.62151594105851,16.050155565492986,51,0,49,False
+eval,90.0,None,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-3.501551059247479,-54.639193263768185,0.0,0,23,77,True
+eval,90.0,None,3,k_oracle_U,k_oracle,choose the strategy too,100,-1.6390954121886658,-58.83107936013536,0.0,0,42,58,True
+eval,90.0,None,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,-1.989460949580665,-11.403128313130283,14.60206050859889,43,0,57,False
+eval,90.0,None,5,k_oracle_io,bayes,Bayes rule with failure signature,100,0.0,0.0,0.0,0,100,0,True
+eval,90.0,None,6,bayes,bayes_switch,strategy switching after a stall,100,-1.4998276816416678,-9.59805055700585,0.0,0,4,96,True
+eval,90.0,None,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-14.381504969905997,-68.43624834990915,9.820697322954242,19,0,81,False
+eval,90.0,None,B,k3,bayes,Bayes without switching vs k=3,100,-13.362994609057559,-68.43624834990915,9.941738201561384,20,0,80,False
+eval,300.0,0.8,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.0,0.0,0.0,0,100,0,False
+eval,300.0,0.8,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.1350151813736415,-61.698903638852876,0.0,0,19,81,True
+eval,300.0,0.8,3,k_oracle_U,k_oracle,choose the strategy too,100,-31.768286358777893,-75.7308950549945,0.0,0,19,81,True
+eval,300.0,0.8,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.1024903713900986,-14.76684025353212,14.16694288630474,71,0,29,False
+eval,300.0,0.8,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.009567466576504242,-2.852743434089724,1.2301360312157862e-13,0,42,58,True
+eval,300.0,0.8,6,bayes,bayes_switch,strategy switching after a stall,100,-2.8046634650655013,-10.597147462073266,0.0,0,20,80,True
+eval,300.0,0.8,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-37.83423811294625,-74.96303233633085,3.960808445582943,3,0,97,False
+eval,300.0,0.8,B,k3,bayes,Bayes without switching vs k=3,100,-34.43596955670128,-73.52625400820295,6.013920904336258,4,0,96,False
+eval,300.0,0.95,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.0,0.0,0.0,0,100,0,False
+eval,300.0,0.95,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.1350151813736415,-61.698903638852876,0.0,0,19,81,True
+eval,300.0,0.95,3,k_oracle_U,k_oracle,choose the strategy too,100,-31.768286358777893,-75.7308950549945,0.0,0,19,81,True
+eval,300.0,0.95,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.1024903713900986,-14.76684025353212,14.16694288630474,71,0,29,False
+eval,300.0,0.95,5,k_oracle_io,bayes,Bayes rule with failure signature,100,-0.0450234961945166,-4.962560113713685,4.0420994890056207e-14,0,41,59,True
+eval,300.0,0.95,6,bayes,bayes_switch,strategy switching after a stall,100,-3.0937117030118655,-11.300073625094386,0.0,0,20,80,True
+eval,300.0,0.95,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-38.39936517498288,-74.96303233633084,3.829880232143821,3,0,97,False
+eval,300.0,0.95,B,k3,bayes,Bayes without switching vs k=3,100,-34.820611311278945,-73.52625400820295,5.972121904671374,4,0,96,False
+eval,300.0,None,1,k3,k_tuned,k=3 -> best k tuned on the population,100,0.0,0.0,0.0,0,100,0,False
+eval,300.0,None,2,k_tuned,k_oracle_U,best k per parameter set (standard strategy),100,-6.1350151813736415,-61.698903638852876,0.0,0,19,81,True
+eval,300.0,None,3,k_oracle_U,k_oracle,choose the strategy too,100,-31.768286358777893,-75.7308950549945,0.0,0,19,81,True
+eval,300.0,None,4,k_oracle,k_oracle_io,"inspection: (strategy, k) per outcome",100,2.1024903713900986,-14.76684025353212,14.16694288630474,71,0,29,False
+eval,300.0,None,5,k_oracle_io,bayes,Bayes rule with failure signature,100,0.0,0.0,0.0,0,100,0,True
+eval,300.0,None,6,bayes,bayes_switch,strategy switching after a stall,100,-2.689920612948321,-9.859690101275328,0.0,0,20,80,True
+eval,300.0,None,T,k3,bayes_switch,total: Bayes with switching vs k=3,100,-37.25723510734609,-74.96303233633081,3.9990047229768755,3,0,97,False
+eval,300.0,None,B,k3,bayes,Bayes without switching vs k=3,100,-34.417483183652465,-73.52625400820294,6.0551371970409935,4,0,96,False

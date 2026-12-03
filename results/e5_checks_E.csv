@@ -1,0 +1,2 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+Prop 2: quantile bracketing holds on all empirical distributions,0.0,0.0,0.0,0,True,12 cases

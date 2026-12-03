@@ -1,0 +1,5 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+Prop 1 (stylized): OSLA strictly suboptimal outside H3 (gap > 0),1.0,1.0,0.0,0,True,relative gap 9.3194%
+info: stylized gap,0.09319366121664685,nan,nan,nan,True,"k_OSLA=0, k*=30"
+Prop 1 (E4 worst case): max gap reproduced,0.002454707044439033,0.0024547070444391693,1.3617579286417936e-16,1e-12,True,
+"Prop 1 (calibrated, flagged, informed, 30 s): gap of the extracted case",0.017234222089353796,0.017234222089353435,3.608224830031759e-16,1e-12,True,gap 1.7234%

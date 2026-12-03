@@ -1,0 +1,228 @@
+===== part A
+      set "E4 ranges" done
+      set "H2 relaxed" done
+PASS  Thm 1: max |gap| OSLA vs DP inside H1,H3,H4 (all priors, both sets): diff=3.6e-15  391455 (sample, class, t_oh, eta, strategy, prior) cases; 25722 of them violate H2
+PASS  Thm 1: H2 not required (cases inside H1,H3,H4 with H2 false > 0): diff=0  
+PASS  Thm 1: DP action = OSLA action at every node (inside, |G|>1e-9): diff=0  
+PASS  Thm 1: stopping set is an up-set (closedness) inside H1,H3,H4: diff=0  
+      max gap outside H1,H3,H4 over all priors: 0.028139 (E4, root prior only: 0.0024547)
+      (87.4 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_A.csv (5 rows)
+===== part B
+PASS  Cor 1: DP value = min_k J(k), all samples, no hypothesis (rel.): diff=1.67e-15  
+PASS  Lemma 2: J(k+1)-J(k) = -P(reach k) G(b_k) (rel. to J(0)): diff=9.59e-15  
+PASS  Cor 1: G(b_k) nonincreasing in k inside H1,H3,H4 (max increment): diff=2.27e-13  
+PASS  Cor 1: k* = min{k: G(b_k)<=0} attains min J inside H1,H3,H4 (rel.): diff=1.73e-16  
+PASS  Cor 1: J(k) unimodal inside H1,H3,H4 (count of violations): diff=0  
+      outside H1,H3,H4: 692 of 9915 cases with a non-unimodal J(k)
+PASS  Lemma 1: closed form J(k=0) vs exact evaluator (cover_screw): diff=0  
+PASS  Lemma 1: closed form J(k=1) vs exact evaluator (cover_screw): diff=0  
+PASS  Lemma 1: closed form J(k=3) vs exact evaluator (cover_screw): diff=3.55e-15  
+PASS  Lemma 1: closed form J(k=7) vs exact evaluator (cover_screw): diff=7.11e-15  
+PASS  Lemma 1: closed form J(k=0) vs exact evaluator (module_bolt): diff=0  
+PASS  Lemma 1: closed form J(k=1) vs exact evaluator (module_bolt): diff=0  
+PASS  Lemma 1: closed form J(k=3) vs exact evaluator (module_bolt): diff=1.42e-14  
+PASS  Lemma 1: closed form J(k=7) vs exact evaluator (module_bolt): diff=0  
+PASS  Lemma 1: closed form J(k=0) vs exact evaluator (busbar_fastener): diff=0  
+PASS  Lemma 1: closed form J(k=1) vs exact evaluator (busbar_fastener): diff=0  
+PASS  Lemma 1: closed form J(k=3) vs exact evaluator (busbar_fastener): diff=0  
+PASS  Lemma 1: closed form J(k=7) vs exact evaluator (busbar_fastener): diff=7.11e-15  
+      (1.3 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_B.csv (18 rows)
+===== part C
+      stylized: H1=True H2=True H3=False H4=True
+      [stylized] p^a = [0.9  0.3  0.09], H = [ 20.  20. 210.], mu = 10, g = [18.   6.  18.9], prior = [0.001  0.8325 0.1665]
+      [stylized] sign of G(b_k), k=0..10: ----+++++++; k_OSLA = 0, k* = 30; J(k_OSLA) = 51.6350, min J = 47.2332
+PASS  Prop 1 (stylized): OSLA strictly suboptimal outside H3 (gap > 0): diff=0  relative gap 9.3194%
+PASS  Prop 1 (E4 worst case): max gap reproduced: diff=1.36e-16  
+      worst-case parameters: mu_theta=0.4497, nu=8.676, fS=0.2658, pN=0.958, uD=0.8693, uS=0.5737, e=0.1832, dN=0.001052, mD=1.308, mS=2.021, ca=25.94, tman_q=0.6622, mh=3.133
+      worst case: H1=True H2=True H3=False H4=True
+      [E4 worst] p^a = [0.958  0.9164 0.7389], H = [47.89 47.89 86.06], mu = 38.9, g = [37.457 35.801 51.654], prior = [0.5503 0.3301 0.1195]
+      [E4 worst] sign of G(b_k), k=0..10: -++++++++++; k_OSLA = 0, k* = 30; J(k_OSLA) = 52.4548, min J = 52.3263
+      flagged worst-case parameters: mu_theta=0.03624, nu=3.747, fS=0.5681, pN=0.9684, uD=0.5549, uS=0.5055, e=0.2593, dN=0.002403, mD=1.523, mS=4.168, ca=26.2, tman_q=0.9056, mh=4.389
+      flagged worst case: H1=True H2=True H3=False H4=True; gap 1.7234%; posterior after a flag [0.7688 0.0999 0.1314]
+      [flagged] p^I = [0.9684 0.7687 0.6358], C_h = [ 51.93  51.93 126.27], c^I = 39.3, g = [37.223 29.243 57.327], h = [ -2.072 -10.053  18.031]
+      [flagged] sign of G(b_k), k=0..12: -++++++++++++; k_OSLA = 0, k* = 30; J(k_OSLA) = 61.698, min J = 60.652, DP = 60.652
+PASS  Prop 1 (calibrated, flagged, informed, 30 s): gap of the extracted case: diff=3.61e-16  gap 1.7234%
+      (0.0 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_C.csv (4 rows)
+===== part D
+PASS  eta=1, H1,H3,H4: DP action independent of engagement-failure count: diff=0  101070 cases
+      eta=None 90 s cover_screw      none    : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s cover_screw      cleared : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s cover_screw      flagged : strategy I, k* = 30 (H1,H3,H4: True)
+      eta=None 90 s module_bolt      none    : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s module_bolt      cleared : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s module_bolt      flagged : strategy I, k* = 30 (H1,H3,H4: True)
+      eta=None 90 s busbar_fastener  none    : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s busbar_fastener  cleared : strategy U, k* = 3 (H1,H3,H4: True)
+      eta=None 90 s busbar_fastener  flagged : strategy I, k* = 30 (H1,H3,H4: True)
+      eta=0.95 90 s cover_screw      none    : strategy U, stalls to escalate tau(0)=2, tau(5)=1, tau(10)=1; engagement failures alone to escalate: 11 (H1,H3,H4: True)
+      eta=0.95 90 s cover_screw      cleared : strategy U, stalls to escalate tau(0)=2, tau(5)=2, tau(10)=1; engagement failures alone to escalate: 15 (H1,H3,H4: True)
+      eta=0.95 90 s cover_screw      flagged : strategy I, stalls to escalate tau(0)=30, tau(5)=25, tau(10)=20; engagement failures alone to escalate: 30 (H1,H3,H4: True)
+      eta=0.95 90 s module_bolt      none    : strategy U, stalls to escalate tau(0)=2, tau(5)=1, tau(10)=1; engagement failures alone to escalate: 12 (H1,H3,H4: True)
+      eta=0.95 90 s module_bolt      cleared : strategy U, stalls to escalate tau(0)=3, tau(5)=2, tau(10)=1; engagement failures alone to escalate: 15 (H1,H3,H4: True)
+      eta=0.95 90 s module_bolt      flagged : strategy I, stalls to escalate tau(0)=30, tau(5)=25, tau(10)=20; engagement failures alone to escalate: 30 (H1,H3,H4: True)
+      eta=0.95 90 s busbar_fastener  none    : strategy U, stalls to escalate tau(0)=2, tau(5)=1, tau(10)=1; engagement failures alone to escalate: 12 (H1,H3,H4: True)
+      eta=0.95 90 s busbar_fastener  cleared : strategy U, stalls to escalate tau(0)=2, tau(5)=2, tau(10)=1; engagement failures alone to escalate: 15 (H1,H3,H4: True)
+      eta=0.95 90 s busbar_fastener  flagged : strategy I, stalls to escalate tau(0)=30, tau(5)=25, tau(10)=20; engagement failures alone to escalate: 30 (H1,H3,H4: True)
+      (9.1 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_D.csv (1 rows)
+===== part E
+      joint k=1: exact P(esc) = 0.1688 (Monte Carlo 0.1683)
+      joint k=1: P(esc)=0.1683, Q95(T)=130.6 s  [>= H_min = 105.2]
+      joint k=2: exact P(esc) = 0.0567 (Monte Carlo 0.0562)
+      joint k=2: P(esc)=0.0562, Q95(T)=141.3 s  [>= H_min = 105.2]
+      joint k=3: exact P(esc) = 0.0336 (Monte Carlo 0.0337)
+      joint k=3: P(esc)=0.0337, Q95(T)=56.4 s  [<= Q_0.9831(A|no esc.) = 56.4]
+      joint k=4: exact P(esc) = 0.0250 (Monte Carlo 0.0248)
+      joint k=4: P(esc)=0.0248, Q95(T)=56.4 s  [<= Q_0.9742(A|no esc.) = 56.4]
+      joint k=5: exact P(esc) = 0.0200 (Monte Carlo 0.0200)
+      joint k=5: P(esc)=0.0200, Q95(T)=56.5 s  [<= Q_0.9694(A|no esc.) = 56.5]
+      joint k=6: exact P(esc) = 0.0165 (Monte Carlo 0.0165)
+      joint k=6: P(esc)=0.0165, Q95(T)=56.3 s  [<= Q_0.9659(A|no esc.) = 56.3]
+      pack t_oh=30 k=1: P(N>=1)=1.000, Q95(N)=23, Q95(T)=2701 s in [862, 3581]
+      pack t_oh=30 k=3: P(N>=1)=0.821, Q95(N)=8, Q95(T)=2704 s in [300, 3045]
+      pack t_oh=90 k=1: P(N>=1)=1.000, Q95(N)=23, Q95(T)=4056 s in [2242, 5082]
+      pack t_oh=90 k=3: P(N>=1)=0.819, Q95(N)=8, Q95(T)=3149 s in [780, 3584]
+      pack t_oh=300 k=1: P(N>=1)=1.000, Q95(N)=23, Q95(T)=8873 s in [7072, 10332]
+      pack t_oh=300 k=3: P(N>=1)=0.821, Q95(N)=8, Q95(T)=4756 s in [2460, 5478]
+PASS  Prop 2: quantile bracketing holds on all empirical distributions: diff=0  12 cases
+      (1.6 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_E.csv (1 rows)
+===== part F
+PASS  Alg 1: nodes = C(K+m, m) (m=1, K=30): diff=0  0.00 s for 200 parameter sets (vectorized)
+PASS  Alg 1: nodes = C(K+m, m) (m=2, K=30): diff=0  0.03 s for 200 parameter sets (vectorized)
+PASS  Alg 1: nodes = C(K+m, m) (m=2, K=30): diff=0  0.04 s for 200 parameter sets (vectorized)
+PASS  Alg 1: nodes = C(K+m, m) (m=4, K=12): diff=0  0.15 s for 200 parameter sets (vectorized)
+PASS  Alg 1: nodes = C(K+m, m) (m=4, K=20): diff=0  0.90 s for 200 parameter sets (vectorized)
+      (1.1 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_F.csv (5 rows)
+===== part G
+      E4 ranges  prior=none     U: max gap outside 0.1048% (module_bolt, t_oh=30, eta=0.95); positive in 1/114
+      E4 ranges  prior=none     I: max gap outside 0.2455% (module_bolt, t_oh=30, eta=0.8); positive in 34/6816
+      E4 ranges  prior=cleared  U: max gap outside 0.0000% (busbar_fastener, t_oh=30, eta=0.8); positive in 0/114
+      E4 ranges  prior=cleared  I: max gap outside 0.0212% (busbar_fastener, t_oh=30, eta=0.95); positive in 19/6816
+      E4 ranges  prior=flagged  U: max gap outside 0.1310% (module_bolt, t_oh=30, eta=None); positive in 3/114
+      E4 ranges  prior=flagged  I: max gap outside 1.7234% (module_bolt, t_oh=30, eta=0.95); positive in 32/6816
+      H2 relaxed prior=none     U: max gap outside 0.0000% (busbar_fastener, t_oh=30, eta=0.95); positive in 0/129
+      H2 relaxed prior=none     I: max gap outside 0.2065% (module_bolt, t_oh=30, eta=None); positive in 16/2856
+      H2 relaxed prior=cleared  U: max gap outside 0.0014% (busbar_fastener, t_oh=30, eta=0.8); positive in 1/129
+      H2 relaxed prior=cleared  I: max gap outside 0.0018% (busbar_fastener, t_oh=30, eta=0.8); positive in 11/2856
+      H2 relaxed prior=flagged  U: max gap outside 2.8139% (module_bolt, t_oh=30, eta=0.95); positive in 2/129
+      H2 relaxed prior=flagged  I: max gap outside 1.9968% (busbar_fastener, t_oh=30, eta=0.8); positive in 15/2856
+      (45.5 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_G.csv (12 rows)
+===== part H
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=None, none): diff=5.32e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.8, none): diff=2.57e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.95, none): diff=1.66e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=None, none): diff=5.48e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.8, none): diff=2.28e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.95, none): diff=2.23e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=None, none): diff=6.67e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.8, none): diff=2.78e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.95, none): diff=3.02e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=None, none): diff=4.36e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.8, none): diff=2.49e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.95, none): diff=1.96e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=None, none): diff=5.8e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.8, none): diff=2.17e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.95, none): diff=2.3e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=None, none): diff=6.66e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.8, none): diff=2.73e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.95, none): diff=3.36e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=None, none): diff=4.36e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.8, none): diff=2.7e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.95, none): diff=1.82e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=None, none): diff=5.79e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.8, none): diff=2.44e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.95, none): diff=2.23e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=None, none): diff=6.99e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.8, none): diff=2.83e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.95, none): diff=3.02e-15  
+      prior=none    : max end-to-end gap closed rule 0.0000% (module_bolt, t_oh=30, eta=0.8); joint_eval "osla" 0.0000%
+      prior=none    : Theorem 1 certifies the chosen strategy in 52452 of 54000 cases (97.13%)
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=None, cleared): diff=5.74e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.8, cleared): diff=1.8e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.95, cleared): diff=2.21e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=None, cleared): diff=6.38e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.8, cleared): diff=2.53e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.95, cleared): diff=2.34e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=None, cleared): diff=7.49e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.8, cleared): diff=2.82e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.95, cleared): diff=3.54e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=None, cleared): diff=6.33e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.8, cleared): diff=1.6e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.95, cleared): diff=2.32e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=None, cleared): diff=7.6e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.8, cleared): diff=2.84e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.95, cleared): diff=2.46e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=None, cleared): diff=7.19e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.8, cleared): diff=2.85e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.95, cleared): diff=3.54e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=None, cleared): diff=5.23e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.8, cleared): diff=1.79e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.95, cleared): diff=1.84e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=None, cleared): diff=6.62e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.8, cleared): diff=2.75e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.95, cleared): diff=2.4e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=None, cleared): diff=6.99e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.8, cleared): diff=2.82e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.95, cleared): diff=3.54e-15  
+      prior=cleared : max end-to-end gap closed rule 0.0000% (module_bolt, t_oh=300, eta=0.95); joint_eval "osla" 0.0000%
+      prior=cleared : Theorem 1 certifies the chosen strategy in 53710 of 54000 cases (99.46%)
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=None, flagged): diff=6.04e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.8, flagged): diff=2.25e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 30 s, eta=0.95, flagged): diff=1.66e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=None, flagged): diff=7.07e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.8, flagged): diff=2.54e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 90 s, eta=0.95, flagged): diff=2.58e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=None, flagged): diff=6.73e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.8, flagged): diff=3.35e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (cover_screw, 300 s, eta=0.95, flagged): diff=2.4e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=None, flagged): diff=5.9e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.8, flagged): diff=1.6e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 30 s, eta=0.95, flagged): diff=1.62e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=None, flagged): diff=6.93e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.8, flagged): diff=2.91e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 90 s, eta=0.95, flagged): diff=2.16e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=None, flagged): diff=7.18e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.8, flagged): diff=3.16e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (module_bolt, 300 s, eta=0.95, flagged): diff=2.34e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=None, flagged): diff=5.3e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.8, flagged): diff=2.38e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 30 s, eta=0.95, flagged): diff=1.8e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=None, flagged): diff=6.79e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.8, flagged): diff=2.67e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 90 s, eta=0.95, flagged): diff=2.4e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=None, flagged): diff=6.69e-16  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.8, flagged): diff=3.46e-15  
+PASS  H: closed rule = optimum when H1,H3,H4 hold for U and I (busbar_fastener, 300 s, eta=0.95, flagged): diff=2.38e-15  
+      prior=flagged : max end-to-end gap closed rule 0.1074% (cover_screw, t_oh=30, eta=0.95); joint_eval "osla" 0.1074%
+      prior=flagged : Theorem 1 certifies the chosen strategy in 50762 of 54000 cases (94.00%)
+      (48.8 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_H.csv (87 rows)
+===== part I
+PASS  Cor 2 (a) prevalence mu_theta +0.10 -> k* nonincreasing: diff=0  33690 cases inside H1,H3,H4 at both values; k* moved in 6901
+PASS  Cor 2 (a) flagged vs cleared, same strategy (sigma+psi>=1) -> k* nonincreasing: diff=0  33690 cases inside H1,H3,H4 at both values; k* moved in 19441
+PASS  Cor 2 (b) attempt time c_a x1.2 -> k* nonincreasing: diff=0  33690 cases inside H1,H3,H4 at both values; k* moved in 8012
+PASS  Cor 2 (c) seized multiplier m_h +1 -> k* nondecreasing: diff=0  32135 cases inside H1,H3,H4 at both values; k* moved in 3663
+PASS  Cor 2 (c) damage weight lambda x2 -> k* nonincreasing: diff=0  33690 cases inside H1,H3,H4 at both values; k* moved in 18839
+PASS  Cor 2 (b) informed overhead kappa 0.5 -> 1.0 -> k* nonincreasing: diff=0  15728 cases inside H1,H3,H4 at both values; k* moved in 5225
+PASS  Cor 2 (d) t_oh up, q_s >= lambda r_s d_s for all s -> k* nondecreasing: diff=0  9391 cases inside H1,H3,H4 at both values; k* moved in 4841
+      info (d) t_oh up WITHOUT the condition: cases with k* decreasing: 124 of 12302
+PASS  Cor 2 (e) scale invariance: k* unchanged when all times x1.7: diff=0  36000 cases (no hypothesis needed)
+PASS  Cor 2 with signature: escalation set grows with prevalence and after a flag (nodes violating inclusion): diff=0  1508 (set, strategy, comparison) cases, all 496 nodes
+      (0.6 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_I.csv (10 rows)
+===== part J
+PASS  Prop 3(a): V(eta = 1/2) = V(no signature) (rel.): diff=6.84e-16  108000 cases
+PASS  Prop 3(a): V(eta) = V(1 - eta) (rel., eta = 0.3 vs 0.7): diff=1.71e-15  
+PASS  Prop 3(a): V non-increasing in eta on [1/2, 1], fixed strategy (max rel. increase): diff=1.22e-15  
+PASS  Prop 3(a): same with the strategy chosen per inspection outcome: diff=5.97e-16  
+      value of the signature eta = 0.95 per joint (90 s, no inspection, strategy chosen): median 0.169%, P95 4.925%, max 10.711%
+PASS  Prop 3(b): uninformative inspection (sigma + psi = 1) = no inspection (rel.): diff=4.4e-16  
+PASS  Prop 3(b): optimal value non-increasing in sigma and psi (max rel. increase): diff=6.4e-16  1620 ordered pairs x 600 sets, eta in {none, 0.95}, cover screw and module bolt, 90 s
+      (100.4 s)
+-> /tmp/cr/run2/ev-pack-fastener-retry-1.0.0/code/../results/e5_checks_J.csv (7 rows)

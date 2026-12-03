@@ -1,0 +1,15 @@
+Data and figures license
+
+The data (data/, results/, matlab/*.csv, robodk/*.csv), the RoboDK station (robodk/*.rdk) and the figures
+(figures/) of this repository are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). Copyright (c) 2026 Claudio Urrea.
+
+You are free to share and adapt this material for any purpose, even commercially, provided that you give
+appropriate credit, provide a link to the license, and indicate if changes were made.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+The counts in data/qu2024_fig12_counts.csv were digitized from Figure 12 of Qu et al. (2024), Automation 5, 50-67,
+https://doi.org/10.3390/automation5020005 (published under CC BY 4.0); cite that article when using them.
+The code (code/, matlab/*.m, robodk/*.py, run_all.sh) is licensed under the MIT License (see LICENSE).

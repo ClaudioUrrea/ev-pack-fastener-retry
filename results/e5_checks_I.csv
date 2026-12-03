@@ -1,0 +1,11 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+Cor 2 (a) prevalence mu_theta +0.10 -> k* nonincreasing,0.0,0.0,0.0,0,True,"33690 cases inside H1,H3,H4 at both values; k* moved in 6901"
+"Cor 2 (a) flagged vs cleared, same strategy (sigma+psi>=1) -> k* nonincreasing",0.0,0.0,0.0,0,True,"33690 cases inside H1,H3,H4 at both values; k* moved in 19441"
+Cor 2 (b) attempt time c_a x1.2 -> k* nonincreasing,0.0,0.0,0.0,0,True,"33690 cases inside H1,H3,H4 at both values; k* moved in 8012"
+Cor 2 (c) seized multiplier m_h +1 -> k* nondecreasing,0.0,0.0,0.0,0,True,"32135 cases inside H1,H3,H4 at both values; k* moved in 3663"
+Cor 2 (c) damage weight lambda x2 -> k* nonincreasing,0.0,0.0,0.0,0,True,"33690 cases inside H1,H3,H4 at both values; k* moved in 18839"
+Cor 2 (b) informed overhead kappa 0.5 -> 1.0 -> k* nonincreasing,0.0,0.0,0.0,0,True,"15728 cases inside H1,H3,H4 at both values; k* moved in 5225"
+"Cor 2 (d) t_oh up, q_s >= lambda r_s d_s for all s -> k* nondecreasing",0.0,0.0,0.0,0,True,"9391 cases inside H1,H3,H4 at both values; k* moved in 4841"
+info (d) t_oh up WITHOUT the condition: cases with k* decreasing,124,12302,nan,nan,True,count / cases (not a pass/fail check)
+Cor 2 (e) scale invariance: k* unchanged when all times x1.7,0.0,0.0,0.0,0,True,36000 cases (no hypothesis needed)
+Cor 2 with signature: escalation set grows with prevalence and after a flag (nodes violating inclusion),0.0,0.0,0.0,0,True,"1508 (set, strategy, comparison) cases, all 496 nodes"

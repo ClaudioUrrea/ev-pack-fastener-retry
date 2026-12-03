@@ -1,0 +1,8 @@
+Figure 2a: escalation counts {('0.95', 'TS'): 2, ('None', 'F'): 3, ('0.95', 'EF'): 12} equal to Table 4 (thresholds_T3.csv)
+Figure 6 (s):
+      policy   ET_s  SDT_s  P50_s  P95_s  P99_s  bound_s    mass
+          k1 3057.8  537.9 2984.2 4051.9 4597.2      8.1     1.0
+          k3 2304.8  433.8 2207.2 3149.2 3659.0      8.1     1.0
+       bayes 2366.3  272.9 2309.9 2890.4 3205.7      8.1     1.0
+   bayes_DES 2361.2  270.3 2307.6 2882.0 3195.0      NaN 20000.0
+bayes_switch 2325.0  233.4 2280.1 2769.1 3032.5      8.1     1.0

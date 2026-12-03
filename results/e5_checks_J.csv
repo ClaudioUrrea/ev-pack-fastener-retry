@@ -1,0 +1,8 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+Prop 3(a): V(eta = 1/2) = V(no signature) (rel.),6.844690556066933e-16,0.0,6.844690556066933e-16,1e-12,True,108000 cases
+"Prop 3(a): V(eta) = V(1 - eta) (rel., eta = 0.3 vs 0.7)",1.7058423729405651e-15,0.0,1.7058423729405651e-15,1e-12,True,
+"Prop 3(a): V non-increasing in eta on [1/2, 1], fixed strategy (max rel. increase)",1.2208164644066248e-15,0.0,1.2208164644066248e-15,1e-12,True,
+Prop 3(a): same with the strategy chosen per inspection outcome,5.966159978121996e-16,0.0,5.966159978121996e-16,1e-12,True,
+"info: value of signature eta=0.95, 90 s, per joint (median, max)",0.0016858609047029315,0.10710593366346534,nan,nan,True,relative to J
+Prop 3(b): uninformative inspection (sigma + psi = 1) = no inspection (rel.),4.39729730480376e-16,0.0,4.39729730480376e-16,1e-12,True,
+Prop 3(b): optimal value non-increasing in sigma and psi (max rel. increase),6.403223131028073e-16,0.0,6.403223131028073e-16,1e-12,True,"1620 ordered pairs x 600 sets, eta in {none, 0.95}, cover screw and module bolt, 90 s"

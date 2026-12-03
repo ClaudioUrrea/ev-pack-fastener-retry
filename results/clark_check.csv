@@ -1,0 +1,3 @@
+quantity,observed,predicted_range,nominal,inside,note
+"first-attempt yield (Method 2, per run of 9 targets)",0.78-0.89 (7/9-8/9),0.665-0.970,0.892,True,binomial 95% predictive interval at nominal q: 6-9 of 9
+cumulative yield within two attempts,1.00 (27/27),0.888-0.999,0.988,True,P(27/27 | nominal) = 0.730; P(27/27 | lower end) = 0.040

@@ -1,0 +1,6 @@
+check,value,reference,max_abs_diff,tol,pass_,note
+"Alg 1: nodes = C(K+m, m) (m=1, K=30)",31.0,31.0,0.0,0,True,0.00 s for 200 parameter sets (vectorized)
+"Alg 1: nodes = C(K+m, m) (m=2, K=30)",496.0,496.0,0.0,0,True,0.03 s for 200 parameter sets (vectorized)
+"Alg 1: nodes = C(K+m, m) (m=2, K=30)",496.0,496.0,0.0,0,True,0.04 s for 200 parameter sets (vectorized)
+"Alg 1: nodes = C(K+m, m) (m=4, K=12)",1820.0,1820.0,0.0,0,True,0.15 s for 200 parameter sets (vectorized)
+"Alg 1: nodes = C(K+m, m) (m=4, K=20)",10626.0,10626.0,0.0,0,True,0.90 s for 200 parameter sets (vectorized)
